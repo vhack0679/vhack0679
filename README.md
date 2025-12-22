@@ -12,13 +12,13 @@
   <img src="https://img.shields.io/badge/AI-Generalist-8A2BE2?style=for-the-badge&logo=OpenAI&logoColor=white"/>
   <img src="https://img.shields.io/badge/Vibe-Developer-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
 
-  <img src="https://img.shields.io/badge/BCA-2025-32CD32?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/BCA-2023-32CD32?style=for-the-badge"/>
 </div>
 <br>
  <h2>🌟 About Me</h2>
   <ul>
     <li>🌱 Currently learning <b>AI Generalist skills & exploring AI Tools</b></li>
-    <li>🎓 Completed <b> Bachelor of Computer Applications (BCA) in 2024</b></li>
+    <li>🎓 Completed <b> Bachelor of Computer Applications (BCA) in 2023</b></li>
    <li>👀 Interested in <b>🧠 Artificial Intelligence</b> | <b>📊 Machine Learning</b> | <b>🤖 Generative AI</b></li>
 <li>
   <a href="https://github.com/vhack0679?tab=repositories" target="_blank">
