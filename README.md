@@ -4,7 +4,7 @@
   <img src="https://user-images.githubusercontent.com/74038190/238353480-219bcc70-f5dc-466b-9a60-29653d8e8433.gif" height="150px"/>
 </div>
 
-  <h3 align="center" style="color:#ffb86c;">🚀 AI Generalist | 🤖 Exploring AI Tools |🎓 BCA Graduate (2023)</h3>
+  <h3 align="center" style="color:#ffb86c;">🚀 AI Generalist | 🤖 Exploring AI Tools |🎓 MCA Graduate (2025)</h3>
     <br></h3>
 <br>
 
@@ -12,13 +12,13 @@
   <img src="https://img.shields.io/badge/AI-Generalist-8A2BE2?style=for-the-badge&logo=OpenAI&logoColor=white"/>
   <img src="https://img.shields.io/badge/Vibe-Developer-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
 
-  <img src="https://img.shields.io/badge/BCA-2023-32CD32?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/MCA-2025-32CD32?style=for-the-badge"/>
 </div>
 <br>
  <h2>🌟 About Me</h2>
   <ul>
     <li>🌱 Currently learning <b>AI Generalist skills & exploring AI Tools</b></li>
-    <li>🎓 Completed <b> Bachelor of Computer Applications (BCA) in 2023</b></li>
+    <li>🎓 Completed <b> Bachelor of Computer Applications (MCA) in 2025</b></li>
    <li>👀 Interested in <b>🧠 Artificial Intelligence</b> | <b>📊 Machine Learning</b> | <b>🤖 Generative AI</b></li>
 <li>
   <a href="https://github.com/vhack0679?tab=repositories" target="_blank">
