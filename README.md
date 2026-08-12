@@ -18,7 +18,7 @@
  <h2>🌟 About Me</h2>
   <ul>
     <li>🌱 Currently learning <b>AI Generalist skills & exploring AI Tools</b></li>
-    <li>🎓 Completed <b> Bachelor of Computer Applications (MCA) in 2025</b></li>
+    <li>🎓 Completed <b> Master of Computer Applications (MCA) in 2025</b></li>
    <li>👀 Interested in <b>🧠 Artificial Intelligence</b> | <b>📊 Machine Learning</b> | <b>🤖 Generative AI</b></li>
 <li>
   <a href="https://github.com/vhack0679?tab=repositories" target="_blank">
