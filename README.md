@@ -31,7 +31,7 @@
   </a>
 </li>
 
-  <li>📫 Contact me: <b style="color:#ff7b72;">vhack0679@gmail.com</b></li>
+  <li>📫 Contact me: <b style="color:#ff7b72;">marativishal28@gmail.com</b></li>
    
   </ul>
 
@@ -40,7 +40,7 @@
     <a href="https://in.linkedin.com/in/vishal-marati-2a86ab232" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
     </a>
-    <a href="mailto:vhack0679@gmail.com">
+    <a href="mailto:marativishal28@gmail.com">
       <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
     </a>
   </p>
