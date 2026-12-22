@@ -27,7 +27,7 @@
 </li>
 <li>
   <a href="https://vishal-marati-portfolio-git.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/My%20Blog-FF5722?style=for-the-badge&logo=blogger&logoColor=white"/>
+    <img src="https://img.shields.io/badge/My%20Portfolio-0A66C2?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
 </li>
 
